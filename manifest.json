@@ -1,0 +1,37 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Vortex RPG",
+    "description": "Sistema de evolucao, atributos e conquistas.",
+    "uuid": "a81f3d72-9b45-4c61-8e20-7d2a6f91b530",
+    "version": [1, 1, 0],
+    "min_engine_version": [1, 26, 0]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "b92e4e83-ac56-4d72-9f31-8e3b7a02c641",
+      "version": [1, 1, 0]
+    },
+    {
+      "type": "script",
+      "language": "javascript",
+      "uuid": "c03f5f94-bd67-4e83-a042-9f4c8b13d752",
+      "version": [1, 1, 0],
+      "entry": "scripts/main.js"
+    }
+  ],
+  "dependencies": [
+    {
+      "module_name": "@minecraft/server",
+      "version": "2.12.0"
+    },
+    {
+      "module_name": "@minecraft/server-ui",
+      "version": "2.4.0"
+    }
+  ],
+  "metadata": {
+    "authors": ["Vortex"]
+  }
+}
